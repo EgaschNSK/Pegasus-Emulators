@@ -1,4 +1,5 @@
 {
   "name": "Pegasus Emulators",
+  "description": "Official upstream compatible emulator packages",
   "packages": []
 }

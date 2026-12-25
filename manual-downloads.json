@@ -1,0 +1,56 @@
+[
+  {
+    "title": "PS5SX3",
+    "version": "v1.0",
+    "filename": "PS5SX3-1.0-fast.zip",
+    "url": "https://github.com/Swordpdf/PS5SX3/releases/download/v1.0/PS5SX3-1.0-fast.zip"
+  },
+  {
+    "title": "PS5SX3",
+    "version": "v1.0",
+    "filename": "PS5SX3-1.0.zip",
+    "url": "https://github.com/Swordpdf/PS5SX3/releases/download/v1.0/PS5SX3-1.0.zip"
+  },
+  {
+    "title": "PS5SX3",
+    "version": "v1.0",
+    "filename": "SHA256SUMS.txt",
+    "url": "https://github.com/Swordpdf/PS5SX3/releases/download/v1.0/SHA256SUMS.txt"
+  },
+  {
+    "title": "PS5SX2",
+    "version": "vk-285-355",
+    "filename": "PS5SX2-vk-285-355.zip",
+    "url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SX2-vk-285-355.zip"
+  },
+  {
+    "title": "PS5SX2",
+    "version": "vk-285-355",
+    "filename": "PS5SX2Installer.elf",
+    "url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SX2Installer.elf"
+  },
+  {
+    "title": "PS5SX2",
+    "version": "vk-285-355",
+    "filename": "PS5SXHelper-no-data-mount.elf",
+    "url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SXHelper-no-data-mount.elf"
+  },
+  {
+    "title": "PS5SX2",
+    "version": "vk-285-355",
+    "filename": "PS5SXHelper.elf",
+    "url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SXHelper.elf"
+  },
+  {
+    "title": "PS5SXP",
+    "version": "sxp-0-3",
+    "filename": "PS5SXP-sxp-0-3.zip",
+    "url": "https://github.com/Swordpdf/PS5SXP/releases/download/sxp-0-3/PS5SXP-sxp-0-3.zip"
+  },
+  {
+    "title": "PS5SXP",
+    "version": "sxp-0-3",
+    "filename": "PS5SXPInstaller.elf",
+    "url": "https://github.com/Swordpdf/PS5SXP/releases/download/sxp-0-3/PS5SXPInstaller.elf"
+  }
+]
